@@ -1,0 +1,72 @@
+{
+  "configVersion": "v3",
+  "app": {
+    "appId": 1089915,
+    "appName": "Husky Fire & EMT",
+    "appType": "watchface",
+    "version": {
+      "code": 1,
+      "name": "1.0.0"
+    },
+    "icon": "icon.png",
+    "vender": "FireEMT",
+    "description": "哈士奇消防 EMT 特仕版錶盤（Amazfit Balance 480x480 AMOLED 專用）：中性深石墨低偏藍底色、帥氣白目哈士奇消防救護員圓窗主插畫、獨立拆層高彩巴騰堡弧形警燈條與雙側 ECG 脈搏波、放大現代幾何粗體時間，以及 4 格長按自訂（10 項全聯動組件）。"
+  },
+  "permissions": [
+    "data:user.hd.heart_rate",
+    "data:user.hd.spo2",
+    "data:user.hd.stress",
+    "data:user.hd.sleep",
+    "data:user.hd.step",
+    "data:user.hd.calorie",
+    "data:user.hd.distance",
+    "data:user.hd.pai",
+    "data:user.hd.readiness"
+  ],
+  "runtime": {
+    "apiVersion": {
+      "compatible": "3.0.0",
+      "target": "3.6.0",
+      "minVersion": "3.0.0"
+    }
+  },
+  "targets": {
+    "balance": {
+      "module": {
+        "watchface": {
+          "path": "watchface/index",
+          "main": 1,
+          "editable": 1,
+          "lockscreen": 0
+        }
+      },
+      "platforms": [
+        {
+          "name": "Amazfit Balance CN",
+          "deviceSource": 8519936
+        },
+        {
+          "name": "Amazfit Balance Global",
+          "deviceSource": 8519937
+        },
+        {
+          "name": "Amazfit Balance Global NFC",
+          "deviceSource": 8519939
+        }
+      ],
+      "designWidth": 480
+    }
+  },
+  "i18n": {
+    "zh-TW": {
+      "appName": "哈士奇消防 EMT 特仕版"
+    },
+    "zh-CN": {
+      "appName": "哈士奇消防 EMT 特仕版"
+    },
+    "en-US": {
+      "appName": "Husky Fire & EMT"
+    }
+  },
+  "defaultLanguage": "zh-TW"
+}
